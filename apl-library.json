@@ -1,20 +1,20 @@
 {
-  "name": "pyqidian",
-  "package": "pyqidian",
-  "version": "1.0.0",
-  "title": "مكتبة pyqidian — مكتبة pyqidian للغة APL للغة APL",
-  "description": "مكتبة pyqidian للغة APL. كلمات عربية للغة APL تلف حزمة pyqidian.",
-  "entry": "pyqidian_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyqidian"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyqidian"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyqidian"
+ "name": "pyqidian",
+ "package": "pyqidian",
+ "version": "1.0.0",
+ "title": "مكتبة pyqidian للغة APL",
+ "description": "مكتبة pyqidian للغة APL. كلمات عربية للغة APL تلف حزمة pyqidian.",
+ "entry": "pyqidian_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyqidian"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyqidian"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyqidian"
 }
