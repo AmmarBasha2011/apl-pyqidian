@@ -3,7 +3,7 @@
  "package": "pyqidian",
  "version": "1.0.0",
  "title": "مكتبة pyqidian للغة APL",
- "description": "مكتبة pyqidian للغة APL. كلمات عربية للغة APL تلف حزمة pyqidian.",
+ "description": "الوصول إلى بيانات منصّة Qidian بأسماء عربية: المستخدم والطلبات والتوقيع.",
  "entry": "pyqidian_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
